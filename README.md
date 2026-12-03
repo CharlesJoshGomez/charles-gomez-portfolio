@@ -28,3 +28,5 @@ A responsive, static personal portfolio built with HTML, CSS, and JavaScript.
 
 ## Important
 This ZIP contains the website source code. It is not yet hosted online. You must publish it (for example, using GitHub Pages) to obtain the public URL required by the submission form.
+
+Portfolio deployment refresh
